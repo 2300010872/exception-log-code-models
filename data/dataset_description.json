@@ -1,0 +1,1246 @@
+{
+  "schema_version": 1,
+  "generated_at": "2026-07-24 15:22:52",
+  "source": "/Users/zhongxiaochuan/Documents/ExceptionLogCodeModels/exception-log-code-models/data/ecsmpf_round1_train_20210625.zip",
+  "source_type": "zip",
+  "tables": {
+    "exceptions": {
+      "member": "ecsmpf_round1_train_20210625/round1_train_nc_exceptions.csv",
+      "uncompressed_bytes": 16745795446,
+      "compressed_bytes": 549072932,
+      "columns": [
+        "nc_ip",
+        "exception_name",
+        "exception_time",
+        "content"
+      ],
+      "rows_scanned": 2000000,
+      "scan_complete": false,
+      "row_limit": 2000000,
+      "elapsed_seconds": 7.451,
+      "rows_per_second": 268430.3150025546,
+      "malformed_rows": 0,
+      "missing_counts": {
+        "nc_ip": 0,
+        "exception_name": 0,
+        "exception_time": 0,
+        "content": 1989388
+      },
+      "invalid_timestamps": 0,
+      "distinct_servers_in_scan": 233,
+      "distinct_exception_types_in_scan": 47,
+      "min_exception_time_in_scan": "2015-11-28 16:22:07",
+      "max_exception_time_in_scan": "2020-12-08 06:52:07",
+      "adjacent_duplicate_key_rows": 951230,
+      "adjacent_duplicate_key_rate": 0.475615,
+      "year_counts_in_scan": {
+        "2015": 48,
+        "2016": 1896286,
+        "2017": 7006,
+        "2018": 24734,
+        "2019": 69267,
+        "2020": 2659
+      },
+      "top_exception_types_in_scan": [
+        {
+          "value": "exception_name_3",
+          "count": 670618
+        },
+        {
+          "value": "exception_name_44",
+          "count": 639131
+        },
+        {
+          "value": "exception_name_55",
+          "count": 551876
+        },
+        {
+          "value": "exception_name_58",
+          "count": 32295
+        },
+        {
+          "value": "exception_name_33",
+          "count": 23685
+        },
+        {
+          "value": "exception_name_17",
+          "count": 11970
+        },
+        {
+          "value": "exception_name_9",
+          "count": 11682
+        },
+        {
+          "value": "exception_name_10",
+          "count": 11642
+        },
+        {
+          "value": "exception_name_32",
+          "count": 10612
+        },
+        {
+          "value": "exception_name_16",
+          "count": 8700
+        },
+        {
+          "value": "exception_name_36",
+          "count": 6871
+        },
+        {
+          "value": "exception_name_2",
+          "count": 5852
+        },
+        {
+          "value": "exception_name_57",
+          "count": 5490
+        },
+        {
+          "value": "exception_name_47",
+          "count": 5490
+        },
+        {
+          "value": "exception_name_15",
+          "count": 1942
+        },
+        {
+          "value": "exception_name_6",
+          "count": 1404
+        },
+        {
+          "value": "exception_name_12",
+          "count": 68
+        },
+        {
+          "value": "exception_name_52",
+          "count": 59
+        },
+        {
+          "value": "exception_name_54",
+          "count": 58
+        },
+        {
+          "value": "exception_name_51",
+          "count": 51
+        }
+      ],
+      "top_servers_by_event_rows_in_scan": [
+        {
+          "value": "95821717-4ece-4a27-84a0-6d03082373c6",
+          "count": 1883145
+        },
+        {
+          "value": "d7769804-b63c-41c3-9781-7ea452ca11fc",
+          "count": 54035
+        },
+        {
+          "value": "4bbdc343-a353-4c40-b09d-bc0fb41dd799",
+          "count": 19323
+        },
+        {
+          "value": "c2fa9adc-5af2-47bb-91c8-6288140850fc",
+          "count": 13102
+        },
+        {
+          "value": "f25c6afc-82a3-4b4f-8d86-7b0a0946f909",
+          "count": 10767
+        },
+        {
+          "value": "cacc013a-655d-40f7-8109-0603cd0d3ca2",
+          "count": 3174
+        },
+        {
+          "value": "aee0e8af-7d89-48f1-ad6c-3dee405cdf9b",
+          "count": 2995
+        },
+        {
+          "value": "4a625ac7-b640-48d2-b915-a5039c5784b9",
+          "count": 1654
+        },
+        {
+          "value": "4e987b86-8b12-499b-a6f9-90d2545d1793",
+          "count": 905
+        },
+        {
+          "value": "f98e9be4-b5c5-45ba-9075-ad595c36465b",
+          "count": 862
+        },
+        {
+          "value": "adab09d5-b49d-4de7-ae75-922862871555",
+          "count": 845
+        },
+        {
+          "value": "245992b6-708b-4f00-9a90-a0a6921503b3",
+          "count": 831
+        },
+        {
+          "value": "b2659455-705c-4ce0-9d90-db7bf862c18a",
+          "count": 812
+        },
+        {
+          "value": "7f42f214-12a2-4529-9bdf-d7dde8e5cc67",
+          "count": 796
+        },
+        {
+          "value": "41b43ac1-e831-41b8-99f1-3b287256feb2",
+          "count": 704
+        },
+        {
+          "value": "921e91d8-462d-4f3c-bfba-4c826328fd5e",
+          "count": 612
+        },
+        {
+          "value": "4c75cc76-cfd9-4656-9e34-49b91c092206",
+          "count": 598
+        },
+        {
+          "value": "609affa9-b48b-4095-a637-82ecda15e9d4",
+          "count": 534
+        },
+        {
+          "value": "46768b80-07a0-4b97-a76e-33b65b73493b",
+          "count": 489
+        },
+        {
+          "value": "9b838ec7-a8a8-4ade-9d66-005d959d0449",
+          "count": 437
+        }
+      ],
+      "sampling_warning": "CSV 可能按服务器和时间排序；前 N 行不是随机样本，时间范围和类别比例只能用于快速检查。",
+      "total_rows_exact": 166397853
+    },
+    "sample_label": {
+      "member": "ecsmpf_round1_train_20210625/round1_train_nc_sample_label.csv",
+      "uncompressed_bytes": 33974404,
+      "compressed_bytes": 2456100,
+      "columns": [
+        "nc_ip",
+        "sample_time",
+        "nc_down_label"
+      ],
+      "rows": 530922,
+      "valid_rows": 530922,
+      "scan_complete": true,
+      "malformed_rows": 0,
+      "missing_counts": {
+        "nc_ip": 0,
+        "sample_time": 0,
+        "nc_down_label": 0
+      },
+      "distinct_servers": 14419,
+      "duplicate_server_time_keys": 0,
+      "invalid_timestamps": 0,
+      "invalid_labels": 0,
+      "label_counts": {
+        "negative": 526285,
+        "positive": 4637
+      },
+      "positive_rate": 0.008733862977989233,
+      "min_sample_time": "2015-11-04 03:50:00",
+      "max_sample_time": "2021-01-29 09:35:00",
+      "quarter_counts": {
+        "2015-Q4": {
+          "rows": 4818,
+          "positive": 0,
+          "negative": 4818,
+          "positive_rate": 0.0
+        },
+        "2016-Q1": {
+          "rows": 48588,
+          "positive": 397,
+          "negative": 48191,
+          "positive_rate": 0.0081707417469334
+        },
+        "2016-Q2": {
+          "rows": 26078,
+          "positive": 143,
+          "negative": 25935,
+          "positive_rate": 0.005483549351944167
+        },
+        "2016-Q3": {
+          "rows": 37722,
+          "positive": 36,
+          "negative": 37686,
+          "positive_rate": 0.0009543502465404804
+        },
+        "2016-Q4": {
+          "rows": 22685,
+          "positive": 630,
+          "negative": 22055,
+          "positive_rate": 0.027771655278818603
+        },
+        "2017-Q1": {
+          "rows": 26006,
+          "positive": 37,
+          "negative": 25969,
+          "positive_rate": 0.0014227485964777358
+        },
+        "2017-Q2": {
+          "rows": 36903,
+          "positive": 224,
+          "negative": 36679,
+          "positive_rate": 0.006069967211337832
+        },
+        "2017-Q3": {
+          "rows": 31603,
+          "positive": 140,
+          "negative": 31463,
+          "positive_rate": 0.004429959181090403
+        },
+        "2017-Q4": {
+          "rows": 18517,
+          "positive": 152,
+          "negative": 18365,
+          "positive_rate": 0.008208673111195119
+        },
+        "2018-Q1": {
+          "rows": 24804,
+          "positive": 39,
+          "negative": 24765,
+          "positive_rate": 0.0015723270440251573
+        },
+        "2018-Q2": {
+          "rows": 23775,
+          "positive": 61,
+          "negative": 23714,
+          "positive_rate": 0.002565720294426919
+        },
+        "2018-Q3": {
+          "rows": 29320,
+          "positive": 37,
+          "negative": 29283,
+          "positive_rate": 0.0012619372442019099
+        },
+        "2018-Q4": {
+          "rows": 10546,
+          "positive": 52,
+          "negative": 10494,
+          "positive_rate": 0.004930779442442633
+        },
+        "2019-Q1": {
+          "rows": 27509,
+          "positive": 562,
+          "negative": 26947,
+          "positive_rate": 0.02042967756007125
+        },
+        "2019-Q2": {
+          "rows": 30803,
+          "positive": 78,
+          "negative": 30725,
+          "positive_rate": 0.0025322208875758856
+        },
+        "2019-Q3": {
+          "rows": 26258,
+          "positive": 348,
+          "negative": 25910,
+          "positive_rate": 0.013253103815979892
+        },
+        "2019-Q4": {
+          "rows": 14744,
+          "positive": 1256,
+          "negative": 13488,
+          "positive_rate": 0.08518719479110147
+        },
+        "2020-Q1": {
+          "rows": 17029,
+          "positive": 127,
+          "negative": 16902,
+          "positive_rate": 0.007457865993305538
+        },
+        "2020-Q2": {
+          "rows": 19915,
+          "positive": 231,
+          "negative": 19684,
+          "positive_rate": 0.011599297012302284
+        },
+        "2020-Q3": {
+          "rows": 14467,
+          "positive": 55,
+          "negative": 14412,
+          "positive_rate": 0.003801755719914288
+        },
+        "2020-Q4": {
+          "rows": 33608,
+          "positive": 32,
+          "negative": 33576,
+          "positive_rate": 0.0009521542489883361
+        },
+        "2021-Q1": {
+          "rows": 5224,
+          "positive": 0,
+          "negative": 5224,
+          "positive_rate": 0.0
+        }
+      },
+      "future_down_missing_by_label": {
+        "positive": 52,
+        "negative": 512493
+      },
+      "positive_time_to_next_down_seconds": {
+        "min": 3.0,
+        "p25": 21527.0,
+        "median": 60588.0,
+        "p75": 113624.0,
+        "p95": 160788.0,
+        "max": 172788.0
+      },
+      "positive_without_future_down_previous_delta_seconds": {
+        "min": 6.0,
+        "p25": 70.0,
+        "median": 102.5,
+        "p75": 163.0,
+        "p95": 214.0,
+        "max": 258.0
+      },
+      "label_horizon_comparison": {
+        "5m": {
+          "true_negative": 526285,
+          "false_positive": 0,
+          "false_negative": 4578,
+          "true_positive": 59,
+          "accuracy": 0.9913772644569259,
+          "precision": 1.0,
+          "recall": 0.012723743799870606,
+          "f1": 0.02512776831345826
+        },
+        "1h": {
+          "true_negative": 526285,
+          "false_positive": 0,
+          "false_negative": 4215,
+          "true_positive": 422,
+          "accuracy": 0.9920609807090307,
+          "precision": 1.0,
+          "recall": 0.09100711667026094,
+          "f1": 0.16683138960268828
+        },
+        "6h": {
+          "true_negative": 526285,
+          "false_positive": 0,
+          "false_negative": 3488,
+          "true_positive": 1149,
+          "accuracy": 0.9934302967290863,
+          "precision": 1.0,
+          "recall": 0.2477895190856157,
+          "f1": 0.39716557207051506
+        },
+        "12h": {
+          "true_negative": 526285,
+          "false_positive": 0,
+          "false_negative": 2775,
+          "true_positive": 1862,
+          "accuracy": 0.9947732435272978,
+          "precision": 1.0,
+          "recall": 0.4015527280569334,
+          "f1": 0.5730112324973073
+        },
+        "24h": {
+          "true_negative": 526285,
+          "false_positive": 0,
+          "false_negative": 1744,
+          "true_positive": 2893,
+          "accuracy": 0.9967151483645432,
+          "precision": 1.0,
+          "recall": 0.6238947595428078,
+          "f1": 0.7683930942895086
+        },
+        "48h": {
+          "true_negative": 526285,
+          "false_positive": 0,
+          "false_negative": 52,
+          "true_positive": 4585,
+          "accuracy": 0.999902057176007,
+          "precision": 1.0,
+          "recall": 0.9887858529221479,
+          "f1": 0.9943613099110822
+        },
+        "72h": {
+          "true_negative": 524788,
+          "false_positive": 1497,
+          "false_negative": 52,
+          "true_positive": 4585,
+          "accuracy": 0.9970824339545169,
+          "precision": 0.7538638605721802,
+          "recall": 0.9887858529221479,
+          "f1": 0.8554902509562459
+        },
+        "7d": {
+          "true_negative": 520494,
+          "false_positive": 5791,
+          "false_negative": 52,
+          "true_positive": 4585,
+          "accuracy": 0.9889946169117121,
+          "precision": 0.44188511950655357,
+          "recall": 0.9887858529221479,
+          "f1": 0.6108039698927595
+        },
+        "14d": {
+          "true_negative": 518032,
+          "false_positive": 8253,
+          "false_negative": 52,
+          "true_positive": 4585,
+          "accuracy": 0.9843574008988137,
+          "precision": 0.35714285714285715,
+          "recall": 0.9887858529221479,
+          "f1": 0.5247496423462089
+        },
+        "30d": {
+          "true_negative": 514515,
+          "false_positive": 11770,
+          "false_negative": 52,
+          "true_positive": 4585,
+          "accuracy": 0.9777330756683656,
+          "precision": 0.2803424029348823,
+          "recall": 0.9887858529221479,
+          "f1": 0.4368330792682926
+        },
+        "48h+5m_post_down_grace": {
+          "true_negative": 526285,
+          "false_positive": 0,
+          "false_negative": 0,
+          "true_positive": 4637,
+          "accuracy": 1.0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "best_matching_horizon_by_f1": "48h+5m_post_down_grace",
+      "default_rolling_split": [
+        {
+          "fold": 1,
+          "validation_period": "2018-Q1",
+          "validation_start": "2018-01-01 00:00:00",
+          "validation_end_exclusive": "2018-04-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 247872,
+            "positive": 1739,
+            "negative": 246133
+          },
+          "purge": {
+            "rows": 230,
+            "positive": 20,
+            "negative": 210
+          },
+          "validation": {
+            "rows": 24804,
+            "positive": 39,
+            "negative": 24765,
+            "positive_rate": 0.0015723270440251573
+          }
+        },
+        {
+          "fold": 2,
+          "validation_period": "2018-Q2",
+          "validation_start": "2018-04-01 00:00:00",
+          "validation_end_exclusive": "2018-07-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 272465,
+            "positive": 1798,
+            "negative": 270667
+          },
+          "purge": {
+            "rows": 441,
+            "positive": 0,
+            "negative": 441
+          },
+          "validation": {
+            "rows": 23775,
+            "positive": 61,
+            "negative": 23714,
+            "positive_rate": 0.002565720294426919
+          }
+        },
+        {
+          "fold": 3,
+          "validation_period": "2018-Q3",
+          "validation_start": "2018-07-01 00:00:00",
+          "validation_end_exclusive": "2018-10-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 295675,
+            "positive": 1859,
+            "negative": 293816
+          },
+          "purge": {
+            "rows": 1006,
+            "positive": 0,
+            "negative": 1006
+          },
+          "validation": {
+            "rows": 29320,
+            "positive": 37,
+            "negative": 29283,
+            "positive_rate": 0.0012619372442019099
+          }
+        },
+        {
+          "fold": 4,
+          "validation_period": "2018-Q4",
+          "validation_start": "2018-10-01 00:00:00",
+          "validation_end_exclusive": "2019-01-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 325618,
+            "positive": 1896,
+            "negative": 323722
+          },
+          "purge": {
+            "rows": 383,
+            "positive": 0,
+            "negative": 383
+          },
+          "validation": {
+            "rows": 10546,
+            "positive": 52,
+            "negative": 10494,
+            "positive_rate": 0.004930779442442633
+          }
+        },
+        {
+          "fold": 5,
+          "validation_period": "2019-Q1",
+          "validation_start": "2019-01-01 00:00:00",
+          "validation_end_exclusive": "2019-04-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 336296,
+            "positive": 1948,
+            "negative": 334348
+          },
+          "purge": {
+            "rows": 251,
+            "positive": 0,
+            "negative": 251
+          },
+          "validation": {
+            "rows": 27509,
+            "positive": 562,
+            "negative": 26947,
+            "positive_rate": 0.02042967756007125
+          }
+        },
+        {
+          "fold": 6,
+          "validation_period": "2019-Q2",
+          "validation_start": "2019-04-01 00:00:00",
+          "validation_end_exclusive": "2019-07-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 363185,
+            "positive": 2510,
+            "negative": 360675
+          },
+          "purge": {
+            "rows": 871,
+            "positive": 0,
+            "negative": 871
+          },
+          "validation": {
+            "rows": 30803,
+            "positive": 78,
+            "negative": 30725,
+            "positive_rate": 0.0025322208875758856
+          }
+        },
+        {
+          "fold": 7,
+          "validation_period": "2019-Q3",
+          "validation_start": "2019-07-01 00:00:00",
+          "validation_end_exclusive": "2019-10-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 394483,
+            "positive": 2588,
+            "negative": 391895
+          },
+          "purge": {
+            "rows": 376,
+            "positive": 0,
+            "negative": 376
+          },
+          "validation": {
+            "rows": 26258,
+            "positive": 348,
+            "negative": 25910,
+            "positive_rate": 0.013253103815979892
+          }
+        },
+        {
+          "fold": 8,
+          "validation_period": "2019-Q4",
+          "validation_start": "2019-10-01 00:00:00",
+          "validation_end_exclusive": "2020-01-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 420800,
+            "positive": 2936,
+            "negative": 417864
+          },
+          "purge": {
+            "rows": 317,
+            "positive": 0,
+            "negative": 317
+          },
+          "validation": {
+            "rows": 14744,
+            "positive": 1256,
+            "negative": 13488,
+            "positive_rate": 0.08518719479110147
+          }
+        },
+        {
+          "fold": 9,
+          "validation_period": "2020-Q1",
+          "validation_start": "2020-01-01 00:00:00",
+          "validation_end_exclusive": "2020-04-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 435564,
+            "positive": 4192,
+            "negative": 431372
+          },
+          "purge": {
+            "rows": 297,
+            "positive": 0,
+            "negative": 297
+          },
+          "validation": {
+            "rows": 17029,
+            "positive": 127,
+            "negative": 16902,
+            "positive_rate": 0.007457865993305538
+          }
+        },
+        {
+          "fold": 10,
+          "validation_period": "2020-Q2",
+          "validation_start": "2020-04-01 00:00:00",
+          "validation_end_exclusive": "2020-07-01 00:00:00",
+          "purge_hours": 48,
+          "train": {
+            "rows": 452476,
+            "positive": 4319,
+            "negative": 448157
+          },
+          "purge": {
+            "rows": 414,
+            "positive": 0,
+            "negative": 414
+          },
+          "validation": {
+            "rows": 19915,
+            "positive": 231,
+            "negative": 19684,
+            "positive_rate": 0.011599297012302284
+          }
+        }
+      ]
+    },
+    "down": {
+      "member": "ecsmpf_round1_train_20210625/round1_train_nc_down.csv",
+      "uncompressed_bytes": 13038,
+      "compressed_bytes": 6458,
+      "columns": [
+        "nc_ip",
+        "down_start_time",
+        "is_active"
+      ],
+      "rows": 206,
+      "scan_complete": true,
+      "malformed_rows": 0,
+      "missing_counts": {
+        "nc_ip": 0,
+        "down_start_time": 0,
+        "is_active": 0
+      },
+      "distinct_servers": 206,
+      "duplicate_server_time_keys": 0,
+      "invalid_timestamps": 0,
+      "invalid_is_active": 0,
+      "is_active_counts": {
+        "True": 179,
+        "False": 27
+      },
+      "min_down_start_time": "2015-11-27 14:45:44",
+      "max_down_start_time": "2020-12-21 23:21:17"
+    },
+    "info": {
+      "member": "ecsmpf_round1_train_20210625/round1_train_nc_info.csv",
+      "uncompressed_bytes": 3202144,
+      "compressed_bytes": 682710,
+      "columns": [
+        "nc_ip",
+        "physical_model",
+        "cpu_generation_full",
+        "manufacturer",
+        "cluster_alias",
+        "cluster_usage",
+        "mem_pn",
+        "mem_manufacturer",
+        "bios_version",
+        "os_release",
+        "bmc_version"
+      ],
+      "rows": 14542,
+      "scan_complete": true,
+      "malformed_rows": 0,
+      "missing_counts": {
+        "nc_ip": 0,
+        "physical_model": 0,
+        "cpu_generation_full": 0,
+        "manufacturer": 0,
+        "cluster_alias": 9,
+        "cluster_usage": 0,
+        "mem_pn": 0,
+        "mem_manufacturer": 0,
+        "bios_version": 0,
+        "os_release": 36,
+        "bmc_version": 0
+      },
+      "distinct_servers": 14542,
+      "duplicate_server_rows": 0,
+      "categorical_columns": {
+        "physical_model": {
+          "distinct_values": 68,
+          "top_values": [
+            {
+              "value": "physical_model_10",
+              "count": 4051
+            },
+            {
+              "value": "physical_model_33",
+              "count": 3120
+            },
+            {
+              "value": "physical_model_20",
+              "count": 1501
+            },
+            {
+              "value": "physical_model_14",
+              "count": 1162
+            },
+            {
+              "value": "physical_model_24",
+              "count": 1123
+            },
+            {
+              "value": "physical_model_46",
+              "count": 558
+            },
+            {
+              "value": "physical_model_32",
+              "count": 463
+            },
+            {
+              "value": "physical_model_44",
+              "count": 307
+            },
+            {
+              "value": "physical_model_30",
+              "count": 198
+            },
+            {
+              "value": "physical_model_53",
+              "count": 176
+            }
+          ]
+        },
+        "cpu_generation_full": {
+          "distinct_values": 6,
+          "top_values": [
+            {
+              "value": "cpu_generation_full_3",
+              "count": 11475
+            },
+            {
+              "value": "cpu_generation_full_5",
+              "count": 1808
+            },
+            {
+              "value": "cpu_generation_full_1",
+              "count": 894
+            },
+            {
+              "value": "cpu_generation_full_2",
+              "count": 163
+            },
+            {
+              "value": "cpu_generation_full_6",
+              "count": 157
+            },
+            {
+              "value": "cpu_generation_full_4",
+              "count": 45
+            }
+          ]
+        },
+        "manufacturer": {
+          "distinct_values": 8,
+          "top_values": [
+            {
+              "value": "manufacturer_4",
+              "count": 7641
+            },
+            {
+              "value": "manufacturer_8",
+              "count": 3249
+            },
+            {
+              "value": "manufacturer_3",
+              "count": 2492
+            },
+            {
+              "value": "manufacturer_5",
+              "count": 662
+            },
+            {
+              "value": "manufacturer_9",
+              "count": 251
+            },
+            {
+              "value": "manufacturer_6",
+              "count": 240
+            },
+            {
+              "value": "manufacturer_2",
+              "count": 5
+            },
+            {
+              "value": "manufacturer_7",
+              "count": 2
+            }
+          ]
+        },
+        "cluster_alias": {
+          "distinct_values": 1075,
+          "top_values": [
+            {
+              "value": "92ad554c-412b-4497-a804-3e5babafb68c",
+              "count": 311
+            },
+            {
+              "value": "27a63d34-67d8-4259-9b00-83542267d114",
+              "count": 293
+            },
+            {
+              "value": "8668b493-f3c4-4057-a979-96cf299593b8",
+              "count": 231
+            },
+            {
+              "value": "57bf4406-b7d4-4d21-97a5-3d2df587c06d",
+              "count": 230
+            },
+            {
+              "value": "b85cb5f2-9efe-4aae-93b1-71b3e72fecb9",
+              "count": 216
+            },
+            {
+              "value": "be2d3ffa-4d47-49f2-ad8b-3bcad78f3309",
+              "count": 214
+            },
+            {
+              "value": "71cb6658-ca75-4b32-b023-03dd9c0018aa",
+              "count": 203
+            },
+            {
+              "value": "6f9b6ded-3cd8-45da-ad8b-78cdbf8902cd",
+              "count": 191
+            },
+            {
+              "value": "5e7c7ae9-331a-4b0f-b560-bc8bdab90e7a",
+              "count": 182
+            },
+            {
+              "value": "eef63dfe-2093-4349-93c0-2518f0428a30",
+              "count": 169
+            }
+          ]
+        },
+        "cluster_usage": {
+          "distinct_values": 18,
+          "top_values": [
+            {
+              "value": "cluster_usage_15",
+              "count": 11065
+            },
+            {
+              "value": "cluster_usage_12",
+              "count": 1138
+            },
+            {
+              "value": "cluster_usage_16",
+              "count": 830
+            },
+            {
+              "value": "cluster_usage_3",
+              "count": 548
+            },
+            {
+              "value": "cluster_usage_10",
+              "count": 389
+            },
+            {
+              "value": "cluster_usage_1",
+              "count": 172
+            },
+            {
+              "value": "cluster_usage_8",
+              "count": 162
+            },
+            {
+              "value": "cluster_usage_5",
+              "count": 101
+            },
+            {
+              "value": "cluster_usage_21",
+              "count": 47
+            },
+            {
+              "value": "cluster_usage_9",
+              "count": 29
+            }
+          ]
+        },
+        "mem_pn": {
+          "distinct_values": 49,
+          "top_values": [
+            {
+              "value": "mem_pn_8",
+              "count": 3820
+            },
+            {
+              "value": "mem_pn_36",
+              "count": 2910
+            },
+            {
+              "value": "mem_pn_24",
+              "count": 2218
+            },
+            {
+              "value": "mem_pn_54",
+              "count": 1417
+            },
+            {
+              "value": "mem_pn_16",
+              "count": 665
+            },
+            {
+              "value": "mem_pn_12",
+              "count": 542
+            },
+            {
+              "value": "mem_pn_19",
+              "count": 508
+            },
+            {
+              "value": "mem_pn_49",
+              "count": 345
+            },
+            {
+              "value": "mem_pn_21",
+              "count": 322
+            },
+            {
+              "value": "mem_pn_26",
+              "count": 316
+            }
+          ]
+        },
+        "mem_manufacturer": {
+          "distinct_values": 6,
+          "top_values": [
+            {
+              "value": "mem_manufacturer_6",
+              "count": 8626
+            },
+            {
+              "value": "mem_manufacturer_4",
+              "count": 3328
+            },
+            {
+              "value": "mem_manufacturer_2",
+              "count": 2576
+            },
+            {
+              "value": "mem_manufacturer_5",
+              "count": 5
+            },
+            {
+              "value": "mem_manufacturer_3",
+              "count": 4
+            },
+            {
+              "value": "mem_manufacturer_1",
+              "count": 3
+            }
+          ]
+        },
+        "bios_version": {
+          "distinct_values": 133,
+          "top_values": [
+            {
+              "value": "bios_version_143",
+              "count": 1355
+            },
+            {
+              "value": "bios_version_31",
+              "count": 1316
+            },
+            {
+              "value": "bios_version_114",
+              "count": 901
+            },
+            {
+              "value": "bios_version_64",
+              "count": 900
+            },
+            {
+              "value": "bios_version_121",
+              "count": 688
+            },
+            {
+              "value": "bios_version_123",
+              "count": 656
+            },
+            {
+              "value": "bios_version_156",
+              "count": 617
+            },
+            {
+              "value": "bios_version_23",
+              "count": 528
+            },
+            {
+              "value": "bios_version_57",
+              "count": 525
+            },
+            {
+              "value": "bios_version_14",
+              "count": 461
+            }
+          ]
+        },
+        "os_release": {
+          "distinct_values": 14,
+          "top_values": [
+            {
+              "value": "os_release_8",
+              "count": 12615
+            },
+            {
+              "value": "os_release_6",
+              "count": 1307
+            },
+            {
+              "value": "os_release_3",
+              "count": 181
+            },
+            {
+              "value": "os_release_2",
+              "count": 171
+            },
+            {
+              "value": "os_release_14",
+              "count": 77
+            },
+            {
+              "value": "os_release_13",
+              "count": 68
+            },
+            {
+              "value": "__MISSING__",
+              "count": 36
+            },
+            {
+              "value": "os_release_4",
+              "count": 21
+            },
+            {
+              "value": "os_release_15",
+              "count": 20
+            },
+            {
+              "value": "os_release_5",
+              "count": 20
+            }
+          ]
+        },
+        "bmc_version": {
+          "distinct_values": 92,
+          "top_values": [
+            {
+              "value": "bmc_version_39",
+              "count": 2225
+            },
+            {
+              "value": "bmc_version_24",
+              "count": 1561
+            },
+            {
+              "value": "bmc_version_95",
+              "count": 1367
+            },
+            {
+              "value": "bmc_version_112",
+              "count": 1169
+            },
+            {
+              "value": "bmc_version_108",
+              "count": 1167
+            },
+            {
+              "value": "bmc_version_94",
+              "count": 882
+            },
+            {
+              "value": "bmc_version_17",
+              "count": 563
+            },
+            {
+              "value": "bmc_version_40",
+              "count": 486
+            },
+            {
+              "value": "bmc_version_85",
+              "count": 467
+            },
+            {
+              "value": "bmc_version_99",
+              "count": 428
+            }
+          ]
+        }
+      }
+    }
+  },
+  "integrity": {
+    "label_to_info": {
+      "child_distinct_servers": 14419,
+      "matched_servers": 14419,
+      "missing_servers": 0,
+      "coverage_rate": 1.0,
+      "missing_server_examples": []
+    },
+    "down_to_info": {
+      "child_distinct_servers": 206,
+      "matched_servers": 206,
+      "missing_servers": 0,
+      "coverage_rate": 1.0,
+      "missing_server_examples": []
+    },
+    "down_to_label": {
+      "child_distinct_servers": 206,
+      "matched_servers": 206,
+      "missing_servers": 0,
+      "coverage_rate": 1.0,
+      "missing_server_examples": []
+    },
+    "exception_to_info": null,
+    "label_to_exception": null
+  },
+  "notes": [
+    "标签预测窗口是通过 sample_time 之后最近一次 down_start_time 与候选窗口比较推断，不替代官方赛题定义。",
+    "异常日志的 adjacent_duplicate_key_rows 只统计相邻的 (nc_ip, exception_name, exception_time) 重复。"
+  ]
+}

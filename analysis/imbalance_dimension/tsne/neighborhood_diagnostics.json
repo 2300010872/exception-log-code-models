@@ -1,0 +1,14 @@
+{
+  "neighbors": 30,
+  "sample_positive_rate": 0.15645983061713398,
+  "mean_same_label_neighbor_rate": 0.9595584348393338,
+  "random_same_label_baseline": 0.7360396959592166,
+  "mean_positive_neighbor_fraction_for_positive_rows": 0.8740780677161959,
+  "median_positive_neighbor_fraction_for_positive_rows": 1.0,
+  "positive_rows_with_majority_positive_neighbors": 0.8990726762993315,
+  "positive_rows_with_zero_positive_neighbors": 0.0038818201423334053,
+  "mean_same_quarter_neighbor_rate": 0.5046867091810912,
+  "random_same_quarter_baseline": 0.0535865545686628,
+  "mean_same_server_neighbor_rate": 0.5716874177548336,
+  "random_same_server_baseline": 0.0130757691910563
+}

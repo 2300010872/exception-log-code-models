@@ -1,0 +1,250 @@
+{
+  "features_glob": "data/processed/window_features_48h_quarterly/quarter_*.parquet",
+  "dataset_rows": 530922,
+  "dataset_positives": 4637,
+  "dataset_negatives": 526285,
+  "dataset_positive_rate": 0.008733862977989233,
+  "sample_rows": 29637,
+  "sample_positives": 4637,
+  "sample_negatives": 25000,
+  "sample_positive_rate": 0.15645983061713398,
+  "negative_sampling": "proportional within calendar quarter",
+  "input_dimensions": 299,
+  "pca_dimensions": 50,
+  "pca_explained_variance_ratio": [
+    0.23278775811195374,
+    0.1788022369146347,
+    0.09190119057893753,
+    0.08610302954912186,
+    0.0755867138504982,
+    0.042610228061676025,
+    0.032516077160835266,
+    0.029494883492588997,
+    0.027048172429203987,
+    0.021408535540103912,
+    0.017656639218330383,
+    0.016439303755760193,
+    0.015620355494320393,
+    0.015453008934855461,
+    0.013668141327798367,
+    0.012115676887333393,
+    0.010303664021193981,
+    0.009146085940301418,
+    0.008233746513724327,
+    0.006901898887008429,
+    0.005022618919610977,
+    0.004378737881779671,
+    0.004125803243368864,
+    0.0033490913920104504,
+    0.003169258823618293,
+    0.002921533538028598,
+    0.0025824960321187973,
+    0.00217604823410511,
+    0.001874042209237814,
+    0.001484779641032219,
+    0.0013832435943186283,
+    0.001267304178327322,
+    0.0012244096724316478,
+    0.0011706991354003549,
+    0.0011128635378554463,
+    0.0010351836681365967,
+    0.0009994194842875004,
+    0.0009675041073933244,
+    0.0008571643265895545,
+    0.0008406976121477783,
+    0.000775845895987004,
+    0.0007229145849123597,
+    0.0006641422514803708,
+    0.0006121642072685063,
+    0.0005989024066366255,
+    0.0005152583471499383,
+    0.0004996855859644711,
+    0.00047981180250644684,
+    0.0004246220050845295,
+    0.00040389259811490774
+  ],
+  "pca_cumulative_explained_variance": 0.9914374947547913,
+  "tsne": {
+    "perplexity": 50.0,
+    "early_exaggeration": 12.0,
+    "learning_rate": "auto",
+    "max_iter": 1000,
+    "method": "barnes_hut",
+    "angle": 0.5,
+    "random_state": 42,
+    "kl_divergence": 0.763057
+  },
+  "trustworthiness_sample_rows": 5000,
+  "trustworthiness_neighbors": 15,
+  "trustworthiness_at_15": 0.9905207045743755,
+  "quarter_sampling": [
+    {
+      "quarter_start": "2015-10-01T00:00:00",
+      "rows": 4818,
+      "positives": 0,
+      "negatives": 4818,
+      "sampled_negatives": 229
+    },
+    {
+      "quarter_start": "2016-01-01T00:00:00",
+      "rows": 48588,
+      "positives": 397,
+      "negatives": 48191,
+      "sampled_negatives": 2289
+    },
+    {
+      "quarter_start": "2016-04-01T00:00:00",
+      "rows": 26078,
+      "positives": 143,
+      "negatives": 25935,
+      "sampled_negatives": 1232
+    },
+    {
+      "quarter_start": "2016-07-01T00:00:00",
+      "rows": 37722,
+      "positives": 36,
+      "negatives": 37686,
+      "sampled_negatives": 1790
+    },
+    {
+      "quarter_start": "2016-10-01T00:00:00",
+      "rows": 22685,
+      "positives": 630,
+      "negatives": 22055,
+      "sampled_negatives": 1048
+    },
+    {
+      "quarter_start": "2017-01-01T00:00:00",
+      "rows": 26006,
+      "positives": 37,
+      "negatives": 25969,
+      "sampled_negatives": 1234
+    },
+    {
+      "quarter_start": "2017-04-01T00:00:00",
+      "rows": 36903,
+      "positives": 224,
+      "negatives": 36679,
+      "sampled_negatives": 1742
+    },
+    {
+      "quarter_start": "2017-07-01T00:00:00",
+      "rows": 31603,
+      "positives": 140,
+      "negatives": 31463,
+      "sampled_negatives": 1495
+    },
+    {
+      "quarter_start": "2017-10-01T00:00:00",
+      "rows": 18517,
+      "positives": 152,
+      "negatives": 18365,
+      "sampled_negatives": 872
+    },
+    {
+      "quarter_start": "2018-01-01T00:00:00",
+      "rows": 24804,
+      "positives": 39,
+      "negatives": 24765,
+      "sampled_negatives": 1176
+    },
+    {
+      "quarter_start": "2018-04-01T00:00:00",
+      "rows": 23775,
+      "positives": 61,
+      "negatives": 23714,
+      "sampled_negatives": 1126
+    },
+    {
+      "quarter_start": "2018-07-01T00:00:00",
+      "rows": 29320,
+      "positives": 37,
+      "negatives": 29283,
+      "sampled_negatives": 1391
+    },
+    {
+      "quarter_start": "2018-10-01T00:00:00",
+      "rows": 10546,
+      "positives": 52,
+      "negatives": 10494,
+      "sampled_negatives": 498
+    },
+    {
+      "quarter_start": "2019-01-01T00:00:00",
+      "rows": 27509,
+      "positives": 562,
+      "negatives": 26947,
+      "sampled_negatives": 1280
+    },
+    {
+      "quarter_start": "2019-04-01T00:00:00",
+      "rows": 30803,
+      "positives": 78,
+      "negatives": 30725,
+      "sampled_negatives": 1460
+    },
+    {
+      "quarter_start": "2019-07-01T00:00:00",
+      "rows": 26258,
+      "positives": 348,
+      "negatives": 25910,
+      "sampled_negatives": 1231
+    },
+    {
+      "quarter_start": "2019-10-01T00:00:00",
+      "rows": 14744,
+      "positives": 1256,
+      "negatives": 13488,
+      "sampled_negatives": 641
+    },
+    {
+      "quarter_start": "2020-01-01T00:00:00",
+      "rows": 17029,
+      "positives": 127,
+      "negatives": 16902,
+      "sampled_negatives": 803
+    },
+    {
+      "quarter_start": "2020-04-01T00:00:00",
+      "rows": 19915,
+      "positives": 231,
+      "negatives": 19684,
+      "sampled_negatives": 935
+    },
+    {
+      "quarter_start": "2020-07-01T00:00:00",
+      "rows": 14467,
+      "positives": 55,
+      "negatives": 14412,
+      "sampled_negatives": 685
+    },
+    {
+      "quarter_start": "2020-10-01T00:00:00",
+      "rows": 33608,
+      "positives": 32,
+      "negatives": 33576,
+      "sampled_negatives": 1595
+    },
+    {
+      "quarter_start": "2021-01-01T00:00:00",
+      "rows": 5224,
+      "positives": 0,
+      "negatives": 5224,
+      "sampled_negatives": 248
+    }
+  ],
+  "neighborhood_diagnostics": {
+    "neighbors": 30,
+    "sample_positive_rate": 0.15645983061713398,
+    "mean_same_label_neighbor_rate": 0.9595584348393338,
+    "random_same_label_baseline": 0.7360396959592166,
+    "mean_positive_neighbor_fraction_for_positive_rows": 0.8740780677161959,
+    "median_positive_neighbor_fraction_for_positive_rows": 1.0,
+    "positive_rows_with_majority_positive_neighbors": 0.8990726762993315,
+    "positive_rows_with_zero_positive_neighbors": 0.0038818201423334053,
+    "mean_same_quarter_neighbor_rate": 0.5046867091810912,
+    "random_same_quarter_baseline": 0.0535865545686628,
+    "mean_same_server_neighbor_rate": 0.5716874177548336,
+    "random_same_server_baseline": 0.0130757691910563
+  }
+}
