@@ -1,0 +1,648 @@
+{
+  "schema_version": 1,
+  "model_count": 56,
+  "total_bytes": 66091473,
+  "models": [
+    {
+      "path": "artifacts/decision_tree_sample/decision_tree.joblib",
+      "bytes": 5191,
+      "sha256": "6adbef59f2b524bc70db52274c89a057968e96013b81364ba366ae4c372058a6",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 62,
+      "preprocessing_metadata": "metadata/model_ready_sample/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8706365503080081
+      }
+    },
+    {
+      "path": "artifacts/lightgbm_sample/lightgbm.joblib",
+      "bytes": 180792,
+      "sha256": "77dcee3d018b0c7222ff72875f876a3fdc818fd5d4da8ddf804137ea5332244f",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 62,
+      "preprocessing_metadata": "metadata/model_ready_sample/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.6956291599838599
+      }
+    },
+    {
+      "path": "artifacts/random_forest_sample/random_forest.joblib",
+      "bytes": 765847,
+      "sha256": "c72d4c118a75521f566b8f5c8756f48f4124675a0336ec17240597814a110ea4",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 62,
+      "preprocessing_metadata": "metadata/model_ready_sample/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.7580956862380953
+      }
+    },
+    {
+      "path": "result/exception_types_smoke/decision_tree/decision_tree.joblib",
+      "bytes": 12755,
+      "sha256": "f8bf9e8de8dcec2faf3d15024d505e72e3d35323e90d528f484bfbe536eeb027",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 295,
+      "preprocessing_metadata": "metadata/model_ready_exception_types_sample/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 1.0
+      }
+    },
+    {
+      "path": "result/exception_types_smoke/lightgbm/lightgbm.joblib",
+      "bytes": 34468,
+      "sha256": "b85daafafa77190bcc09b425b55e30507799093870073118d1bc75be3ecebfb0",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 295,
+      "preprocessing_metadata": "metadata/model_ready_exception_types_sample/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.83541398708146
+      }
+    },
+    {
+      "path": "result/exception_types_smoke/random_forest/random_forest.joblib",
+      "bytes": 39955,
+      "sha256": "f268ec2677f536faf27cce6dd8e2dc1e55028ae6b96780a7de4f3fc71fb540f5",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 295,
+      "preprocessing_metadata": "metadata/model_ready_exception_types_sample/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8975067126965859
+      }
+    },
+    {
+      "path": "result/feature_optimization_compact_v2_pilot/fold_01/lightgbm/lightgbm.joblib",
+      "bytes": 725093,
+      "sha256": "a085d875eaf8d901377ed1a3ee5364a285ca51361ee6cc36e66042910056423a",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 366,
+      "preprocessing_metadata": "result/feature_optimization_compact_v2_pilot/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.014770468879085123
+      }
+    },
+    {
+      "path": "result/feature_optimization_compact_v2_pilot/fold_02/lightgbm/lightgbm.joblib",
+      "bytes": 911984,
+      "sha256": "569bb612df15543597290e8c51f48e0584651b72e50b0f9f7e069581618702ba",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 367,
+      "preprocessing_metadata": "result/feature_optimization_compact_v2_pilot/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.717242671959621
+      }
+    },
+    {
+      "path": "result/feature_optimization_compact_v2_pilot/fold_03/lightgbm/lightgbm.joblib",
+      "bytes": 1151536,
+      "sha256": "5635c15e8abbb46b32aadb03a71424dec699bd4817a09e3645e4a27b0e2afd9c",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 367,
+      "preprocessing_metadata": "result/feature_optimization_compact_v2_pilot/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.7141707126440693
+      }
+    },
+    {
+      "path": "result/feature_optimization_pilot/fold_01/lightgbm/lightgbm.joblib",
+      "bytes": 780104,
+      "sha256": "b9d6cfb42976ddece501731d6d1fc5e15390a0d26eb0805d7298b97dba5c4ba4",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 373,
+      "preprocessing_metadata": "result/feature_optimization_pilot/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.011991065796927273
+      }
+    },
+    {
+      "path": "result/feature_optimization_pilot/fold_02/lightgbm/lightgbm.joblib",
+      "bytes": 993763,
+      "sha256": "5b70a326bf85fc2fdcd34b30fef9ea68b35172a7ebed3d88c692884fbda9edaf",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 374,
+      "preprocessing_metadata": "result/feature_optimization_pilot/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.6895295591717316
+      }
+    },
+    {
+      "path": "result/feature_optimization_pilot/fold_03/lightgbm/lightgbm.joblib",
+      "bytes": 1254403,
+      "sha256": "4fb5faceeeeb2ea119def7f34882cadab6fea593c4881a58cc829b71c83a3a73",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 374,
+      "preprocessing_metadata": "result/feature_optimization_pilot/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.7520569709077677
+      }
+    },
+    {
+      "path": "result/lightgbm_class_weight_pilot/fold_01/lightgbm_class_weight.joblib",
+      "bytes": 683056,
+      "sha256": "905a4a44f9ddcf74be83750657955380bedb04c7ef5527327bc75732b6f39856",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_class_weight_pilot/fold_02/lightgbm_class_weight.joblib",
+      "bytes": 1079339,
+      "sha256": "bef86d6ae9bd8c6ab74a440c9727ac5f350271dd401a6f4be3aef9e0cf26e0ba",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_class_weight_pilot/fold_03/lightgbm_class_weight.joblib",
+      "bytes": 1270414,
+      "sha256": "23f6ea5d044261619feeca0e5774ca054db9376b41caea928fac61878fbd23cf",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_threshold_quarter_holdout/fold_01/quarter_holdout_lightgbm.joblib",
+      "bytes": 680428,
+      "sha256": "424753fb47a69c5fd0aceaa46759fa327b0348c8c5bc67187237facd06907ea3",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "selected_threshold": 0.2736147975405236
+      }
+    },
+    {
+      "path": "result/lightgbm_threshold_quarter_holdout/fold_02/quarter_holdout_lightgbm.joblib",
+      "bytes": 1076544,
+      "sha256": "569032dec7a9feffb66ab085ecaf642d32d368c68087bbb3c80da7e37b2b99f5",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "selected_threshold": 0.03344824313893391
+      }
+    },
+    {
+      "path": "result/lightgbm_threshold_quarter_holdout/fold_03/quarter_holdout_lightgbm.joblib",
+      "bytes": 1260985,
+      "sha256": "6534eac860d04bd1fd9bf951110ef16a9411901a88ccad333800775e2d414634",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "selected_threshold": 0.6283080732298837
+      }
+    },
+    {
+      "path": "result/lightgbm_train_fit_diagnostic/fold_01/lightgbm_refit.joblib",
+      "bytes": 697282,
+      "sha256": "ebfd08b72fb834d86348a37de17243941aecb3277b4a1871c17c04b9e880d5e0",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5
+      }
+    },
+    {
+      "path": "result/lightgbm_tuning_f1_pilot/fold_01/lightgbm_tuned.joblib",
+      "bytes": 25696,
+      "sha256": "aac253fd5e09f91a06c50f5daca35d8c8513189cb929324e285d5fa82a128ca0",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_tuning_f1_pilot/fold_02/lightgbm_tuned.joblib",
+      "bytes": 47198,
+      "sha256": "837ec20febe42f6d52ce4b6f5b8bf6f8491cf504bd5368036a4571357de9f4df",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_tuning_f1_pilot/fold_03/lightgbm_tuned.joblib",
+      "bytes": 88811,
+      "sha256": "2fe505e4244369e54be71bc29bf125a8008e3e47e09585ce570161f75b95b96c",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_tuning_nested_f1_pilot/fold_01/lightgbm_nested_f1.joblib",
+      "bytes": 148930,
+      "sha256": "34ff6bbc8c91cc6ee027bd28606940a9b0b0426b977d56e598503ebd7bb84645",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 362,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_tuning_pilot/fold_01/lightgbm_tuned.joblib",
+      "bytes": 62976,
+      "sha256": "bc48b8afc6e076fb2bd8867a520ccf724b9c4d7f8bd57e03baf74e6328d2a616",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_tuning_pilot/fold_02/lightgbm_tuned.joblib",
+      "bytes": 29486,
+      "sha256": "c6c31dd62d2c2e69e21b0e3e9b83a078608f267569849253cd80f66ef6e4fce7",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/lightgbm_tuning_pilot/fold_03/lightgbm_tuned.joblib",
+      "bytes": 42571,
+      "sha256": "5c5d36d88d8d04db1b2e6f5f14a350c0b90d76699d5403166b5eb880417fb000",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {}
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_01/decision_tree/decision_tree.joblib",
+      "bytes": 15659,
+      "sha256": "d0423ed2cc2cf288f4be9c98bf8bf441ce070da6beb95ad318a13a3b13fda214",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.9792440819574295
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_01/lightgbm/lightgbm.joblib",
+      "bytes": 683597,
+      "sha256": "92929584d19b923079b1922faa8a35a74e71cdb0fc67045b45cc0e680da28824",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.015479033934235555
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_01/random_forest/random_forest.joblib",
+      "bytes": 3910075,
+      "sha256": "2a21efe5350490a3cdc229c7c71cfc20b3ae18ca3ed9864725427c324f3c5fa4",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 363,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_01/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8655695575305956
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_02/decision_tree/decision_tree.joblib",
+      "bytes": 15366,
+      "sha256": "8923d2a78e14ffaf083dfe79ae0514b62f146b0f03e1e9549137a73d1c1eb906",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.9499801357646155
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_02/lightgbm/lightgbm.joblib",
+      "bytes": 1079880,
+      "sha256": "8aa4e68ca04760f42cd96b7d45d01208f9ade8050b2cdee0888f7f40c7e76e1d",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.713951582385081
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_02/random_forest/random_forest.joblib",
+      "bytes": 4004822,
+      "sha256": "cd41c9cdc1d97bd4811cd1f96bfc876ff13867631d837f293c591c61e6ae6fb0",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_02/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8101851858319509
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_03/decision_tree/decision_tree.joblib",
+      "bytes": 15846,
+      "sha256": "ceb25cb0ac5db7829ce2094895df385f3ecc7c852dc61a3fa6790c095c699517",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8364313838510143
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_03/lightgbm/lightgbm.joblib",
+      "bytes": 1277272,
+      "sha256": "b5302a28830b447367e0dbd7096576ef9623e60c0735a84e951dbfac3997c106",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.9335094038699256
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_03/random_forest/random_forest.joblib",
+      "bytes": 4064502,
+      "sha256": "9a8db3d3216b43ac5156d7eae427c7352ab4073994294571cf29076f4adb1f15",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 364,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_03/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8810537777805761
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_04/decision_tree/decision_tree.joblib",
+      "bytes": 16063,
+      "sha256": "77d2d454287a351ece84e29ed4e73e8fae6ec716f13c7302f8da5a26961ee845",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 366,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_04/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.4551465024547524
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_04/lightgbm/lightgbm.joblib",
+      "bytes": 1811473,
+      "sha256": "6e5ad4f75a0f04480ac01f0e03032ad2839eac3dea14a83d0c4434a018457b04",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 366,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_04/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.3833514266356163
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_04/random_forest/random_forest.joblib",
+      "bytes": 4101679,
+      "sha256": "c95b3a45505e17310c39a5e539739b0ff56dae736d249c0238b0da81e8130cea",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 366,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_04/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8778486094598262
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_05/decision_tree/decision_tree.joblib",
+      "bytes": 15743,
+      "sha256": "b2d58e8bc49134d8205bbb440cbace57be1c683018ad184b499a18f841d63bc4",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 367,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_05/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.975391034195203
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_05/lightgbm/lightgbm.joblib",
+      "bytes": 1770289,
+      "sha256": "9ee4c59e37d9c9f273c2e7a67bcde00b499b3d93852e85ce90d1525067477514",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 367,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_05/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.003454683885865486
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_05/random_forest/random_forest.joblib",
+      "bytes": 4133999,
+      "sha256": "a40fe3754a46163ad7b4c46fb66e293733ffb86ba38c0563506db57b50569357",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 367,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_05/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.7480267665032477
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_06/decision_tree/decision_tree.joblib",
+      "bytes": 16280,
+      "sha256": "dc8eaa9d27bac470743a3dfbe4583d2d2f1669cbdfa9767afa14e921621f5bfd",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_06/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.845509536022838
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_06/lightgbm/lightgbm.joblib",
+      "bytes": 690218,
+      "sha256": "5c6724f4b24f8ef3a73526f35636d779ab5f42327085c5c0eef420f90ce9216c",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_06/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.9112364679960558
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_06/random_forest/random_forest.joblib",
+      "bytes": 4051496,
+      "sha256": "e2ca7cb9b3e2194b272b4bdadbc8032bab5bc8f42a1535b757dfd553d46d361e",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_06/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.6799889870480953
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_07/decision_tree/decision_tree.joblib",
+      "bytes": 16280,
+      "sha256": "ede4d4c126c15809216ba9a75f2df88393722cfed891238d7747b4c58782002d",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_07/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.9736329378701047
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_07/lightgbm/lightgbm.joblib",
+      "bytes": 740218,
+      "sha256": "11f5a5ff84ec40535c5135f4943c2e160fd4adb66f356d7dc0d3089794b2005a",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_07/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.47079716769550123
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_07/random_forest/random_forest.joblib",
+      "bytes": 4222856,
+      "sha256": "5dcec4e42c840a2cbaad6c6f90df5d863c8f9bf39b0e280601101b66d94000f8",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_07/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.41790433102420554
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_08/decision_tree/decision_tree.joblib",
+      "bytes": 16440,
+      "sha256": "53dea58ffc43e633ff296b96022979d405e3e1715077aa49db8e776563f89fbc",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_08/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8571760132972863
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_08/lightgbm/lightgbm.joblib",
+      "bytes": 648570,
+      "sha256": "fbb887c2d0e28e92077e1965f9b885e6e91bbe1aa8936353e197199e08fa7afa",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_08/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.3776804397246686
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_08/random_forest/random_forest.joblib",
+      "bytes": 4363816,
+      "sha256": "7f0e3c6efa78103b1bb33592f6b9f74a1b8f555dd8c5ff8b099d9baea827d19a",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_08/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.3356980789579118
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_09/decision_tree/decision_tree.joblib",
+      "bytes": 16760,
+      "sha256": "b998660e0acc8155b73df9789965ee4c3b34cb87592479f3425d30a598e99540",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_09/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8741386153861606
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_09/lightgbm/lightgbm.joblib",
+      "bytes": 428073,
+      "sha256": "5a5e7ed27434a282fbd5b7c821abafb3687d3bccb25bad20db0400429fe77063",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_09/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.7976822227181791
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_09/random_forest/random_forest.joblib",
+      "bytes": 4549416,
+      "sha256": "d3c064ebb0dc12c7f394cb72483d9fe37cf8ae0d1865b8eb8b0c27bbdabc788b",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_09/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8046319399241753
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_10/decision_tree/decision_tree.joblib",
+      "bytes": 16600,
+      "sha256": "0c8c5791462acb6d0fb7ba0d45d39dc359d2b6b759d86d8e3623658bcdc1d044",
+      "model_type": "sklearn.tree._classes.DecisionTreeClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_10/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.8844472829866394
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_10/lightgbm/lightgbm.joblib",
+      "bytes": 781722,
+      "sha256": "993f1a32bb70deb7cbf08cd824c45dbda064bc5717148e451a8ccfbd1058d367",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_10/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.2223191470944712
+      }
+    },
+    {
+      "path": "result/rolling_quarter_models/fold_10/random_forest/random_forest.joblib",
+      "bytes": 4566856,
+      "sha256": "1f0b1bf93a84fd629cdfede2ebe16f68fd4253805aa3869cdb18bc7efb2f83a6",
+      "model_type": "sklearn.ensemble._forest.RandomForestClassifier",
+      "feature_count": 368,
+      "preprocessing_metadata": "result/rolling_quarter_models/fold_10/model_ready/preprocessing_metadata.json",
+      "thresholds": {
+        "default_threshold": 0.5,
+        "diagnostic_threshold": 0.6774256914130273
+      }
+    }
+  ]
+}

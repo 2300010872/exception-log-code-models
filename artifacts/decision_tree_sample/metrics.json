@@ -1,0 +1,202 @@
+{
+  "model": "DecisionTreeClassifier",
+  "versions": {
+    "numpy": "2.5.1",
+    "scikit_learn": "1.9.0"
+  },
+  "parameters": {
+    "ccp_alpha": 0.0,
+    "class_weight": "balanced",
+    "criterion": "gini",
+    "max_depth": 5,
+    "max_features": null,
+    "max_leaf_nodes": null,
+    "min_impurity_decrease": 0.0,
+    "min_samples_leaf": 10,
+    "min_samples_split": 20,
+    "min_weight_fraction_leaf": 0.0,
+    "monotonic_cst": null,
+    "random_state": 42,
+    "splitter": "best"
+  },
+  "train": {
+    "rows": 399,
+    "positives": 81,
+    "negatives": 318
+  },
+  "validation": {
+    "rows": 101,
+    "positives": 19,
+    "negatives": 82
+  },
+  "features": {
+    "input_count": 84,
+    "used_count": 62,
+    "zero_variance_dropped": [
+      "has_server_info",
+      "seconds_since_last_exception_is_missing",
+      "onehot_cpu_generation_full_000",
+      "onehot_cpu_generation_full_001",
+      "onehot_cpu_generation_full_002",
+      "onehot_manufacturer_000",
+      "onehot_manufacturer_002",
+      "onehot_cluster_usage_000",
+      "onehot_cluster_usage_002",
+      "onehot_mem_manufacturer_000",
+      "onehot_mem_manufacturer_002",
+      "onehot_os_release_002",
+      "physical_model_is_missing",
+      "physical_model_is_unknown",
+      "mem_pn_is_missing",
+      "mem_pn_is_unknown",
+      "bios_version_is_missing",
+      "bios_version_is_unknown",
+      "bmc_version_is_missing",
+      "bmc_version_is_unknown",
+      "cluster_alias_is_missing",
+      "cluster_alias_is_unknown"
+    ]
+  },
+  "tree": {
+    "depth": 5,
+    "leaves": 9
+  },
+  "probability_metrics": {
+    "average_precision": 0.6489201308454595,
+    "roc_auc": 0.8735558408215661
+  },
+  "threshold_0_5": {
+    "threshold": 0.5,
+    "accuracy": 0.8514851485148515,
+    "balanced_accuracy": 0.8478818998716302,
+    "precision": 0.5714285714285714,
+    "recall": 0.8421052631578947,
+    "f1": 0.6808510638297872,
+    "predicted_positives": 28,
+    "confusion_matrix": {
+      "true_negative": 70,
+      "false_positive": 12,
+      "false_negative": 3,
+      "true_positive": 16
+    }
+  },
+  "diagnostic_best_validation_threshold": {
+    "threshold": 0.8706365503080081,
+    "accuracy": 0.8712871287128713,
+    "balanced_accuracy": 0.8398587933247754,
+    "precision": 0.625,
+    "recall": 0.7894736842105263,
+    "f1": 0.6976744186046512,
+    "predicted_positives": 24,
+    "confusion_matrix": {
+      "true_negative": 73,
+      "false_positive": 9,
+      "false_negative": 4,
+      "true_positive": 15
+    },
+    "search_best_f1": 0.6976744186046512,
+    "warning": "该阈值使用验证集标签选择，只用于诊断，不是无偏评估。"
+  },
+  "top_features": [
+    {
+      "rank": 1,
+      "feature": "exception_count_24h",
+      "importance": 0.6887523405057332
+    },
+    {
+      "rank": 2,
+      "feature": "log1p_exception_count_1h",
+      "importance": 0.2047975838408078
+    },
+    {
+      "rank": 3,
+      "feature": "onehot_cpu_generation_full_003",
+      "importance": 0.0537153873232965
+    },
+    {
+      "rank": 4,
+      "feature": "onehot_mem_manufacturer_005",
+      "importance": 0.029120591550545326
+    },
+    {
+      "rank": 5,
+      "feature": "log1p_exception_type_count_24h",
+      "importance": 0.018623513636568716
+    },
+    {
+      "rank": 6,
+      "feature": "exception_ratio_24h_in_48h",
+      "importance": 0.003900644483867628
+    },
+    {
+      "rank": 7,
+      "feature": "exception_count_1h",
+      "importance": 0.0009295606646875669
+    },
+    {
+      "rank": 8,
+      "feature": "log1p_seconds_since_last_exception",
+      "importance": 0.00016037799449339696
+    },
+    {
+      "rank": 9,
+      "feature": "bios_version_frequency",
+      "importance": 0.0
+    },
+    {
+      "rank": 10,
+      "feature": "bmc_version_frequency",
+      "importance": 0.0
+    },
+    {
+      "rank": 11,
+      "feature": "cluster_alias_frequency",
+      "importance": 0.0
+    },
+    {
+      "rank": 12,
+      "feature": "exception_count_12h",
+      "importance": 0.0
+    },
+    {
+      "rank": 13,
+      "feature": "exception_count_48h",
+      "importance": 0.0
+    },
+    {
+      "rank": 14,
+      "feature": "exception_count_6h",
+      "importance": 0.0
+    },
+    {
+      "rank": 15,
+      "feature": "exception_ratio_12h_in_48h",
+      "importance": 0.0
+    },
+    {
+      "rank": 16,
+      "feature": "exception_ratio_6h_in_48h",
+      "importance": 0.0
+    },
+    {
+      "rank": 17,
+      "feature": "exception_type_count_12h",
+      "importance": 0.0
+    },
+    {
+      "rank": 18,
+      "feature": "exception_type_count_1h",
+      "importance": 0.0
+    },
+    {
+      "rank": 19,
+      "feature": "exception_type_count_24h",
+      "importance": 0.0
+    },
+    {
+      "rank": 20,
+      "feature": "exception_type_count_48h",
+      "importance": 0.0
+    }
+  ]
+}

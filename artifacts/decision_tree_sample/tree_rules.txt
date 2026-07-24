@@ -1,0 +1,25 @@
+|--- exception_count_24h <= 36.500000
+|   |--- log1p_exception_count_1h <= 1.039721
+|   |   |--- weights: [1.254717, 24.629630] class: 1
+|   |--- log1p_exception_count_1h >  1.039721
+|   |   |--- onehot_cpu_generation_full_003 <= 0.500000
+|   |   |   |--- log1p_exception_type_count_24h <= 1.497866
+|   |   |   |   |--- weights: [146.801887, 0.000000] class: 0
+|   |   |   |--- log1p_exception_type_count_24h >  1.497866
+|   |   |   |   |--- onehot_mem_manufacturer_005 <= 0.500000
+|   |   |   |   |   |--- weights: [11.919811, 9.851852] class: 0
+|   |   |   |   |--- onehot_mem_manufacturer_005 >  0.500000
+|   |   |   |   |   |--- weights: [25.721698, 0.000000] class: 0
+|   |   |--- onehot_cpu_generation_full_003 >  0.500000
+|   |   |   |--- weights: [6.900943, 9.851852] class: 1
+|--- exception_count_24h >  36.500000
+|   |--- exception_ratio_24h_in_48h <= 0.845459
+|   |   |--- weights: [4.391509, 29.555556] class: 1
+|   |--- exception_ratio_24h_in_48h >  0.845459
+|   |   |--- exception_count_1h <= 1212.500000
+|   |   |   |--- log1p_seconds_since_last_exception <= 5.075720
+|   |   |   |   |--- weights: [0.000000, 76.351852] class: 1
+|   |   |   |--- log1p_seconds_since_last_exception >  5.075720
+|   |   |   |   |--- weights: [0.627358, 22.166667] class: 1
+|   |   |--- exception_count_1h >  1212.500000
+|   |   |   |--- weights: [1.882075, 27.092593] class: 1
