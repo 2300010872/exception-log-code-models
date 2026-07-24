@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/
+
+# Competition data and generated feature caches.
+data/*.csv
+data/*.zip
+data/processed/

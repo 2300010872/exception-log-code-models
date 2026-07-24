@@ -1,0 +1,169 @@
+﻿filter,kind,quarter,positives,negatives,positive_retention,negative_rejection
+exception_count_1h <= 0,simple_rule,2019-Q2,78,30725,1.0,0.0
+exception_count_1h <= 0,simple_rule,2019-Q3,348,25910,1.0,0.0
+exception_count_1h <= 0,simple_rule,2019-Q4,1256,13488,1.0,0.0
+exception_count_1h <= 0,simple_rule,2020-Q1,127,16902,1.0,0.0
+exception_count_1h <= 0,simple_rule,2020-Q2,231,19684,1.0,0.0
+exception_count_1h <= 0,simple_rule,2020-Q3,55,14412,1.0,0.0
+exception_count_1h <= 0,simple_rule,2020-Q4,32,33576,1.0,0.0
+exception_count_6h <= 0,simple_rule,2019-Q2,78,30725,1.0,0.0
+exception_count_6h <= 0,simple_rule,2019-Q3,348,25910,1.0,0.0
+exception_count_6h <= 0,simple_rule,2019-Q4,1256,13488,1.0,0.0
+exception_count_6h <= 0,simple_rule,2020-Q1,127,16902,1.0,0.0
+exception_count_6h <= 0,simple_rule,2020-Q2,231,19684,1.0,0.0
+exception_count_6h <= 0,simple_rule,2020-Q3,55,14412,1.0,0.0
+exception_count_6h <= 0,simple_rule,2020-Q4,32,33576,1.0,0.0
+exception_count_24h <= 1,simple_rule,2019-Q2,78,30725,1.0,0.0026362896663954436
+exception_count_24h <= 1,simple_rule,2019-Q3,348,25910,0.9942528735632183,0.004592821304515631
+exception_count_24h <= 1,simple_rule,2019-Q4,1256,13488,0.9984076433121019,0.004151838671411625
+exception_count_24h <= 1,simple_rule,2020-Q1,127,16902,1.0,0.003135723583007928
+exception_count_24h <= 1,simple_rule,2020-Q2,231,19684,1.0,0.009804917699654542
+exception_count_24h <= 1,simple_rule,2020-Q3,55,14412,1.0,0.004926450180405218
+exception_count_24h <= 1,simple_rule,2020-Q4,32,33576,1.0,0.002114605670717179
+exception_count_48h <= 2,simple_rule,2019-Q2,78,30725,1.0,0.001790073230268511
+exception_count_48h <= 2,simple_rule,2019-Q3,348,25910,0.9942528735632183,0.0042840602084137395
+exception_count_48h <= 2,simple_rule,2019-Q4,1256,13488,0.9976114649681529,0.004596678529062871
+exception_count_48h <= 2,simple_rule,2020-Q1,127,16902,1.0,0.003017394391196308
+exception_count_48h <= 2,simple_rule,2020-Q2,231,19684,1.0,0.009347693558219874
+exception_count_48h <= 2,simple_rule,2020-Q3,55,14412,1.0,0.0043713572023313906
+exception_count_48h <= 2,simple_rule,2020-Q4,32,33576,1.0,0.0021741720276387895
+exception_type_count_1h <= 0,simple_rule,2019-Q2,78,30725,1.0,0.0
+exception_type_count_1h <= 0,simple_rule,2019-Q3,348,25910,1.0,0.0
+exception_type_count_1h <= 0,simple_rule,2019-Q4,1256,13488,1.0,0.0
+exception_type_count_1h <= 0,simple_rule,2020-Q1,127,16902,1.0,0.0
+exception_type_count_1h <= 0,simple_rule,2020-Q2,231,19684,1.0,0.0
+exception_type_count_1h <= 0,simple_rule,2020-Q3,55,14412,1.0,0.0
+exception_type_count_1h <= 0,simple_rule,2020-Q4,32,33576,1.0,0.0
+exception_type_count_6h <= 0,simple_rule,2019-Q2,78,30725,1.0,0.0
+exception_type_count_6h <= 0,simple_rule,2019-Q3,348,25910,1.0,0.0
+exception_type_count_6h <= 0,simple_rule,2019-Q4,1256,13488,1.0,0.0
+exception_type_count_6h <= 0,simple_rule,2020-Q1,127,16902,1.0,0.0
+exception_type_count_6h <= 0,simple_rule,2020-Q2,231,19684,1.0,0.0
+exception_type_count_6h <= 0,simple_rule,2020-Q3,55,14412,1.0,0.0
+exception_type_count_6h <= 0,simple_rule,2020-Q4,32,33576,1.0,0.0
+exception_type_count_24h <= 0,simple_rule,2019-Q2,78,30725,1.0,0.0
+exception_type_count_24h <= 0,simple_rule,2019-Q3,348,25910,1.0,0.0
+exception_type_count_24h <= 0,simple_rule,2019-Q4,1256,13488,1.0,0.0
+exception_type_count_24h <= 0,simple_rule,2020-Q1,127,16902,1.0,0.0
+exception_type_count_24h <= 0,simple_rule,2020-Q2,231,19684,1.0,0.0
+exception_type_count_24h <= 0,simple_rule,2020-Q3,55,14412,1.0,0.0
+exception_type_count_24h <= 0,simple_rule,2020-Q4,32,33576,1.0,0.0
+exception_type_count_48h <= 0,simple_rule,2019-Q2,78,30725,1.0,0.0
+exception_type_count_48h <= 0,simple_rule,2019-Q3,348,25910,1.0,0.0
+exception_type_count_48h <= 0,simple_rule,2019-Q4,1256,13488,1.0,0.0
+exception_type_count_48h <= 0,simple_rule,2020-Q1,127,16902,1.0,0.0
+exception_type_count_48h <= 0,simple_rule,2020-Q2,231,19684,1.0,0.0
+exception_type_count_48h <= 0,simple_rule,2020-Q3,55,14412,1.0,0.0
+exception_type_count_48h <= 0,simple_rule,2020-Q4,32,33576,1.0,0.0
+no exception_name_15 in 12h,distribution_tail,2019-Q2,78,30725,0.9358974358974359,0.8232384052074858
+no exception_name_15 in 12h,distribution_tail,2019-Q3,348,25910,0.9540229885057472,0.7018911617136241
+no exception_name_15 in 12h,distribution_tail,2019-Q4,1256,13488,0.07563694267515919,0.6848309608540926
+no exception_name_15 in 12h,distribution_tail,2020-Q1,127,16902,0.8661417322834646,0.6615193468228612
+no exception_name_15 in 12h,distribution_tail,2020-Q2,231,19684,0.9826839826839827,0.6657691526112579
+no exception_name_15 in 12h,distribution_tail,2020-Q3,55,14412,0.8181818181818181,0.7153066888703858
+no exception_name_15 in 12h,distribution_tail,2020-Q4,32,33576,0.9375,0.20067905646890635
+exception_name_47 count_1h <= 1,distribution_tail,2019-Q2,78,30725,0.9487179487179487,0.8218063466232709
+exception_name_47 count_1h <= 1,distribution_tail,2019-Q3,348,25910,0.27873563218390807,0.7424160555769973
+exception_name_47 count_1h <= 1,distribution_tail,2019-Q4,1256,13488,0.07404458598726116,0.6670373665480427
+exception_name_47 count_1h <= 1,distribution_tail,2020-Q1,127,16902,0.8976377952755905,0.6028280676842978
+exception_name_47 count_1h <= 1,distribution_tail,2020-Q2,231,19684,0.9783549783549783,0.5897175370859581
+exception_name_47 count_1h <= 1,distribution_tail,2020-Q3,55,14412,0.8727272727272728,0.6863724673882875
+exception_name_47 count_1h <= 1,distribution_tail,2020-Q4,32,33576,0.96875,0.19856445079818918
+exception_count_48h <= 7,distribution_tail,2019-Q2,78,30725,0.9743589743589743,0.03462978030919447
+exception_count_48h <= 7,distribution_tail,2019-Q3,348,25910,0.9913793103448276,0.03512157468159012
+exception_count_48h <= 7,distribution_tail,2019-Q4,1256,13488,0.9968152866242038,0.06479833926453143
+exception_count_48h <= 7,distribution_tail,2020-Q1,127,16902,1.0,0.04697668914921311
+exception_count_48h <= 7,distribution_tail,2020-Q2,231,19684,1.0,0.05252997358260516
+exception_count_48h <= 7,distribution_tail,2020-Q3,55,14412,0.9818181818181818,0.06446017207882321
+exception_count_48h <= 7,distribution_tail,2020-Q4,32,33576,1.0,0.01891231832261139
+exception_type_count_48h == 1,distribution_tail,2019-Q2,78,30725,1.0,0.022978030919446706
+exception_type_count_48h == 1,distribution_tail,2019-Q3,348,25910,0.9942528735632183,0.029486684677730607
+exception_type_count_48h == 1,distribution_tail,2019-Q4,1256,13488,0.9968152866242038,0.04737544483985765
+exception_type_count_48h == 1,distribution_tail,2020-Q1,127,16902,1.0,0.03555792213939179
+exception_type_count_48h == 1,distribution_tail,2020-Q2,231,19684,1.0,0.0420138183296078
+exception_type_count_48h == 1,distribution_tail,2020-Q3,55,14412,1.0,0.05065223424923675
+exception_type_count_48h == 1,distribution_tail,2020-Q4,32,33576,1.0,0.015100071479628305
+aggregate_14d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.009536208299430431
+aggregate_14d low-score,two_stage_model,2019-Q3,348,25910,0.9971264367816092,0.0075260517174835975
+aggregate_14d low-score,two_stage_model,2019-Q4,1256,13488,0.9840764331210191,0.021055753262158958
+aggregate_14d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.009407170749023783
+aggregate_14d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.00807762649867913
+aggregate_14d low-score,two_stage_model,2020-Q3,55,14412,0.9818181818181818,0.008742714404662781
+aggregate_14d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0037526804860614723
+full_299d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3645890968266884
+full_299d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.18020069471246622
+full_299d low-score,two_stage_model,2019-Q4,1256,13488,0.7340764331210191,0.0025948991696322656
+full_299d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.003609040350254408
+full_299d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0016764885185937817
+full_299d low-score,two_stage_model,2020-Q3,55,14412,0.9454545454545454,0.008673327782403553
+full_299d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0016380748153442936
+pca_8d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3594792514239219
+pca_8d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.24299498263218836
+pca_8d low-score,two_stage_model,2019-Q4,1256,13488,1.0,0.03580960854092527
+pca_8d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.0001774937877174299
+pca_8d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.004419833367201788
+pca_8d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.00617540938107133
+pca_8d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0004169644984512747
+pca_16d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3600325467860049
+pca_16d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.242609031262061
+pca_16d low-score,two_stage_model,2019-Q4,1256,13488,0.9920382165605095,0.03632858837485172
+pca_16d low-score,two_stage_model,2020-Q1,127,16902,1.0,5.9164595905809965e-05
+pca_16d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0027941475309896362
+pca_16d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.0067305023591451565
+pca_16d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.00017869907076483203
+pca_32d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3614320585842148
+pca_32d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.23994596680818217
+pca_32d low-score,two_stage_model,2019-Q4,1256,13488,0.8415605095541401,0.038923487544483985
+pca_32d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.003076558987102118
+pca_32d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0012700670595407438
+pca_32d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.004718290313627533
+pca_32d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0014891589230402668
+pca_64d low-score,two_stage_model,2019-Q2,78,30725,1.0,6.509357200976404e-05
+pca_64d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.0
+pca_64d low-score,two_stage_model,2019-Q4,1256,13488,1.0,0.0
+pca_64d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.0
+pca_64d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0
+pca_64d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.0
+pca_64d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0
+pca_128d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3650447518307567
+pca_128d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.21099961404862988
+pca_128d low-score,two_stage_model,2019-Q4,1256,13488,0.8415605095541401,0.020685053380782917
+pca_128d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.003135723583007928
+pca_128d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0025401341190814876
+pca_128d low-score,two_stage_model,2020-Q3,55,14412,0.9454545454545454,0.010407993338884263
+pca_128d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0017869907076483202
+svd_8d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3557038242473556
+svd_8d low-score,two_stage_model,2019-Q3,348,25910,0.9971264367816092,0.244654573523736
+svd_8d low-score,two_stage_model,2019-Q4,1256,13488,1.0,0.04218564650059312
+svd_8d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.008933853981777304
+svd_8d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.005994716521032311
+svd_8d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.007563141826255898
+svd_8d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0034846318799142246
+svd_16d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3646216436126932
+svd_16d low-score,two_stage_model,2019-Q3,348,25910,0.9971264367816092,0.24785796989579312
+svd_16d low-score,two_stage_model,2019-Q4,1256,13488,0.9872611464968153,0.04225978647686833
+svd_16d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.008519701810436636
+svd_16d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0061471245681772
+svd_16d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.009783513738551207
+svd_16d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.003693114129139862
+svd_32d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.3493572009764036
+svd_32d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.23813199536858357
+svd_32d low-score,two_stage_model,2019-Q4,1256,13488,0.8598726114649682,0.03721826809015421
+svd_32d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.00029582297952904983
+svd_32d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0007112375533428165
+svd_32d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.0017346655564807105
+svd_32d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.000268048606147248
+svd_64d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.0
+svd_64d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.0
+svd_64d low-score,two_stage_model,2019-Q4,1256,13488,0.9020700636942676,0.0
+svd_64d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.0
+svd_64d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0
+svd_64d low-score,two_stage_model,2020-Q3,55,14412,1.0,0.0
+svd_64d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.0
+svd_128d low-score,two_stage_model,2019-Q2,78,30725,1.0,0.36712774613506916
+svd_128d low-score,two_stage_model,2019-Q3,348,25910,1.0,0.22589733693554612
+svd_128d low-score,two_stage_model,2019-Q4,1256,13488,0.8503184713375797,0.029433570581257413
+svd_128d low-score,two_stage_model,2020-Q1,127,16902,1.0,0.0033723819666311677
+svd_128d low-score,two_stage_model,2020-Q2,231,19684,1.0,0.0028957528957528956
+svd_128d low-score,two_stage_model,2020-Q3,55,14412,0.9454545454545454,0.010893699694698862
+svd_128d low-score,two_stage_model,2020-Q4,32,33576,1.0,0.001965689778413152
