@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
-  "model_count": 56,
-  "total_bytes": 66091473,
+  "model_count": 57,
+  "total_bytes": 66916686,
   "models": [
     {
       "path": "artifacts/decision_tree_sample/decision_tree.joblib",
@@ -25,6 +25,17 @@
       "thresholds": {
         "default_threshold": 0.5,
         "diagnostic_threshold": 0.6956291599838599
+      }
+    },
+    {
+      "path": "artifacts/lightgbm_temporal_drift/frozen_model.joblib",
+      "bytes": 825213,
+      "sha256": "3876eb6e453a31b602bbd45c2f03ba314d231f8d2722da2c5824fbebcc414173",
+      "model_type": "lightgbm.sklearn.LGBMClassifier",
+      "feature_count": 299,
+      "preprocessing_metadata": "artifacts/lightgbm_temporal_drift/preprocessing_metadata.json",
+      "thresholds": {
+        "selected_threshold": 0.7104060143583971
       }
     },
     {

@@ -19,7 +19,7 @@
 - 由程序生成的 Parquet 特征、训练集和验证集。
 - `validation_predictions.csv`、`calibration_predictions.csv` 和 `test_predictions.csv` 等逐样本输出。
 
-当前模型共 56 个，合计约 63 MiB，最大单文件约 4.35 MiB，因此可以直接使用普通 Git，不需要 Git LFS。模型是训练数据的派生产物，仍应只向有权限的人员提供。
+当前模型共 57 个，合计约 63.8 MiB，最大单文件约 4.35 MiB，因此可以直接使用普通 Git，不需要 Git LFS。模型是训练数据的派生产物，仍应只向有权限的人员提供。
 
 ## 环境
 
@@ -90,9 +90,12 @@ data/
 .\.venv\Scripts\python.exe src\tune_lightgbm_quarter_holdout_threshold.py --help
 .\.venv\Scripts\python.exe src\run_feature_optimization_pilot.py --help
 .\.venv\Scripts\python.exe src\diagnose_lightgbm_train_fit.py --help
+.\.venv\Scripts\python.exe tools\run_lightgbm_temporal_drift.py --jobs 4 --threads 4
 ```
 
 调优脚本覆盖类别权重、模型内部参数、分类阈值和组合特征实验。外层季度验证集只用于最终评价，不参与模型拟合、参数选择或阈值选择。
+
+`run_lightgbm_temporal_drift.py` 使用内部时间段选择树数、独立校准期选择一次 F1 阈值，然后冻结模型、预处理、类别权重和阈值评估 2019Q1–2020Q4。脚本同时输出逐季度指标、active-event recall、top-30 特征 PSI、固定阈值 permutation importance、单变量 AUC/KS、失效候选摘要、图表和可复现运行清单；2021Q1 没有正样本，只作为负样本告警率和输入漂移补充。
 
 ## 模型文件
 
@@ -154,4 +157,3 @@ git push -u origin main
 ```
 
 接收方执行 `git clone` 后，VS Code 和 GitLens 会自动识别仓库。GitHub 仓库建议设置为私有；私有仓库也不能替代竞赛数据许可、公司日志保密要求或模型分发授权。
-

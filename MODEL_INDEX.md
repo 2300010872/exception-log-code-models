@@ -1,10 +1,11 @@
 # 模型索引
 
-本仓库共包含 56 个 `.joblib` 模型，合计约 63.03 MiB。模型单文件均小于 5 MiB，可由普通 Git 管理。
+本仓库共包含 57 个 `.joblib` 模型，合计约 63.8 MiB。模型单文件均小于 5 MiB，可由普通 Git 管理。
 
 | 分组 | 数量 | 约占空间 | 说明 |
 |---|---:|---:|---|
 | `artifacts/*_sample/` | 3 | 0.91 MiB | 小样本试运行模型 |
+| `artifacts/lightgbm_temporal_drift/` | 1 | 0.79 MiB | 冻结 B 配置时间漂移实验模型 |
 | `result/rolling_quarter_models/` | 30 | 49.63 MiB | 10 个季度滚动折，每折保存多个分类模型 |
 | `result/exception_types_smoke/` | 3 | 0.08 MiB | 异常类型特征冒烟验证 |
 | `result/feature_optimization_pilot/` | 3 | 2.89 MiB | 组合特征试验 |
@@ -32,4 +33,3 @@
 ```powershell
 .\.venv\Scripts\python.exe tools\validate_model_artifacts.py
 ```
-

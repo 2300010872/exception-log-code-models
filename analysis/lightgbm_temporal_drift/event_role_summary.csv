@@ -1,0 +1,9 @@
+role,positive_rows,all_events,active_mapped_positive_rows,active_events
+inner_fit,1739,65,1680,54
+inner_purge_gap,20,1,20,1
+inner_early_stop,100,13,98,11
+train_calibration_purge_gap,0,0,0,0
+calibration,89,18,85,16
+calibration_test_purge_gap,0,0,0,0
+frozen_test,2689,64,2670,54
+distribution_only,0,0,0,0
